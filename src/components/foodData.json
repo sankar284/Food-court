@@ -1,0 +1,258 @@
+[
+  {
+    "id": 1,
+    "name": "Pizza",
+    "image": "/assets/items/pizza.jpeg",
+    "price": 199,
+    "location": "Banjara Hills",
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "name": "Burger",
+    "image": "/assets/items/burger.jpeg",
+    "price": 149,
+    "location": "Ameerpet",
+    "rating": 4.2
+  },
+  {
+    "id": 3,
+    "name": "Pasta",
+    "image": "/assets/items/pasta.jpeg",
+    "price": 179,
+    "location": "Madhapur",
+    "rating": 4.3
+  },
+  {
+    "id": 4,
+    "name": "Veg Biryani",
+    "image": "/assets/items/veg biryani.jpeg",
+    "price": 249,
+    "location": "Charminar",
+    "rating": 4.8
+  },
+  {
+    "id": 5,
+    "name": "Mutton Curry",
+    "image": "/assets/items/mutton curry.jpeg",
+    "price": 299,
+    "location": "Hitech City",
+    "rating": 4.4
+  },
+  {
+    "id": 6,
+    "name": "Chicken Fry",
+    "image": "/assets/items/chicken curry.jpeg",
+    "price": 129,
+    "location": "Kondapur",
+    "rating": 4.1
+  },
+  {
+    "id": 7,
+    "name": "Noodles",
+    "image": "/assets/items/noodles.jpeg",
+    "price": 109,
+    "location": "Begumpet",
+    "rating": 4.0
+  },
+  {
+    "id": 8,
+    "name": "Chicken Tandoori",
+    "image": "/assets/items/Chicken tandoori.jpeg",
+    "price": 119,
+    "location": "Jubilee Hills",
+    "rating": 4.2
+  },
+  {
+    "id": 9,
+    "name": "Gobi Manchuria",
+    "image": "/assets/items/Gobi.jpeg",
+    "price": 89,
+    "location": "Kukatpally",
+    "rating": 3.9
+  },
+  {
+    "id": 10,
+    "name": "Dosa",
+    "image": "/assets/items/dosa.jpeg",
+    "price": 99,
+    "location": "Mehdipatnam",
+    "rating": 4.6
+  },
+  {
+    "id": 11,
+    "name": "Idli",
+    "image": "/assets/items/idli.jpeg",
+    "price": 69,
+    "location": "Dilsukhnagar",
+    "rating": 4.5
+  },
+  {
+    "id": 12,
+    "name": "Upma",
+    "image": "/assets/items/upma.jpeg",
+    "price": 79,
+    "location": "Nampally",
+    "rating": 4.1
+  },
+  {
+    "id": 13,
+    "name": "Pongal",
+    "image": "/assets/items/pongal.jpeg",
+    "price": 59,
+    "location": "Miyapur",
+    "rating": 4.0
+  },
+  {
+    "id": 14,
+    "name": "Chapati",
+    "image": "/assets/items/chapati.jpeg",
+    "price": 49,
+    "location": "Somajiguda",
+    "rating": 4.3
+  },
+  {
+    "id": 15,
+    "name": "Paneer Tikka",
+    "image": "/assets/items/paneer tikka.jpeg",
+    "price": 189,
+    "location": "LB Nagar",
+    "rating": 4.6
+  },
+  {
+    "id": 16,
+    "name": "Poori",
+    "image": "/assets/items/poori.jpeg",
+    "price": 129,
+    "location": "Malakpet",
+    "rating": 4.7
+  },
+  {
+    "id": 17,
+    "name": "Chicken 65",
+    "image": "/assets/items/chicken 65.jpeg",
+    "price": 119,
+    "location": "Tarnaka",
+    "rating": 4.4
+  },
+  {
+    "id": 18,
+    "name": "Chilly Chicken",
+    "image": "/assets/items/chilly chicken.jpeg",
+    "price": 99,
+    "location": "Kacheguda",
+    "rating": 4.2
+  },
+  {
+    "id": 19,
+    "name": "Mutton Biryani",
+    "image": "/assets/items/mutton biryani.jpeg",
+    "price": 149,
+    "location": "SR Nagar",
+    "rating": 4.3
+  },
+  {
+    "id": 20,
+    "name": "Butter Chicken",
+    "image": "/assets/items/butter chicken.jpeg",
+    "price": 219,
+    "location": "Gachibowli",
+    "rating": 4.9
+  },
+  {
+    "id": 21,
+    "name": "Chicken Kabab",
+    "image": "/assets/items/kabab.jpeg",
+    "price": 189,
+    "location": "Toli Chowki",
+    "rating": 4.5
+  },
+  {
+    "id": 22,
+    "name": "Grilled Fish",
+    "image": "/assets/items/grilled fish.jpeg",
+    "price": 239,
+    "location": "Langar Houz",
+    "rating": 4.4
+  },
+  {
+    "id": 23,
+    "name": "Chicken Curry",
+    "image": "/assets/items/chicken curry.jpeg",
+    "price": 179,
+    "location": "Panjagutta",
+    "rating": 4.6
+  },
+  {
+    "id": 24,
+    "name": "Fish Kabab",
+    "image": "/assets/items/fish kabab.jpeg",
+    "price": 269,
+    "location": "Secunderabad",
+    "rating": 4.7
+  },
+  {
+    "id": 25,
+    "name": "Fish Fry",
+    "image": "/assets/items/fish fry.jpeg",
+    "price": 199,
+    "location": "Attapur",
+    "rating": 4.3
+  },
+  {
+    "id": 26,
+    "name": "Egg Curry",
+    "image": "/assets/items/egg curry.jpeg",
+    "price": 149,
+    "location": "Yousufguda",
+    "rating": 4.2
+  },
+  {
+    "id": 27,
+    "name": "Masala Dosa",
+    "image": "/assets/items/masala dosa.jpeg",
+    "price": 89,
+    "location": "ECIL",
+    "rating": 4.6
+  },
+  {
+    "id": 28,
+    "name": "Onion Dosa",
+    "image": "/assets/items/onion dosa.jpeg",
+    "price": 129,
+    "location": "Khairatabad",
+    "rating": 4.1
+  },
+  {
+    "id": 29,
+    "name": "Mushroom Curry",
+    "image": "/assets/items/mushroom curry.jpeg",
+    "price": 139,
+    "location": "Musheerabad",
+    "rating": 4.4
+  },
+  {
+    "id": 30,
+    "name": "Chicken Mandi Biryani",
+    "image": "/assets/items/mutton biryani.jpeg",
+    "price": 79,
+    "location": "Chikkadpally",
+    "rating": 4.8
+  },
+  {
+    "id": 31,
+    "name": "Chicken Shavarma",
+    "image": "/assets/items/veg shawarma.jpeg",
+    "price": 109,
+    "location": "Shanath Nagar",
+    "rating": 4.8
+  },
+  {
+    "id": 32,
+    "name": "Veg Shawarma",
+    "image": "/assets/items/veg shawarma.jpeg",
+    "price": 79,
+    "location": "Balanagar",
+    "rating": 4.8
+  }
+]
